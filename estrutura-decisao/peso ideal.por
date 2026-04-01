@@ -12,10 +12,10 @@ programa
 		 escreva("informe o sexo")
 		leia(sexo)
 
-		se(sexo == "masculino"){
+		se(sexo == "homem"){
 		 escreva("o peso ideal do homem é", 72.7 * h - 58)}
 		
-		senao se(sexo == "feminino"){
+		senao se(sexo == "mulher"){
 			escreva("o peso ideal e da mulher e", 62.1 * h - 44.7)}
 			
 		
@@ -32,7 +32,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 130; 
+ * @POSICAO-CURSOR = 307; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
